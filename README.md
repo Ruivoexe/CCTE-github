@@ -678,3 +678,8 @@ Antes da publicação definitiva do repositório, recomenda-se selecionar uma li
 O CCTE foi desenvolvido como projeto de Trabalho de Conclusão de Curso (TCC) do curso de Análise e Desenvolvimento de Sistemas do IFFar – Campus Alegrete.
 
 O repositório contém os arquivos do sistema, instruções básicas e documentação relacionada ao projeto.
+
+## Repositório
+
+Código-fonte e documentação disponíveis no GitHub:
+https://github.com/Ruivoexe/CCTE-github
