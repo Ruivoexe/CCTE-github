@@ -672,3 +672,9 @@ Coordenador do curso: Marcelo Rosa
 A licença do projeto ainda não foi definida.
 
 Antes da publicação definitiva do repositório, recomenda-se selecionar uma licença compatível com os objetivos acadêmicos e educacionais do CCTE.
+
+## Status do projeto
+
+O CCTE foi desenvolvido como projeto de Trabalho de Conclusão de Curso (TCC) do curso de Análise e Desenvolvimento de Sistemas do IFFar – Campus Alegrete.
+
+O repositório contém os arquivos do sistema, instruções básicas e documentação relacionada ao projeto.
